@@ -1,4 +1,3 @@
-##### Please note this site was built and tested in Chrome. We do not support any other browsers.
 
 [Registration/Security Module](http://127.0.0.1:8000/ris/register/)  
 Provide the requested fields on the registration page, and press the register button. You will be notified if you are missing some information
