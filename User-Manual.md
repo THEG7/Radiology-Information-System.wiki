@@ -6,7 +6,7 @@ Provide the requested fields on the registration page, and press the register bu
 Provide the username and password you used during registration and click sign in.  
 
 [Home Page/Display/Search Module](http://127.0.0.1:8000/ris/)  
-This module wraps together the display of the users images, and the display of user searches. Upon initial login the user is presented with all of their records with a preview of associated images. When the previewed image thumbnail is clicked, the user is redirected to a page of all the thumbnails for the associated record. When any of these thumbnails is clicked it will be displayed in the main viewing pane. Another click on the image will render it in its full size
+This module wraps together the display of the users records, and the display of user searches. Upon initial login the user is presented with all of their records with a preview of associated images. The security module ensures users only see their own records. Each record includes a thumbnail preview of associated images. When the previewed thumbnail is clicked, the user is redirected to a page of thumbnails of all the images associated with the record. When any of these thumbnails is clicked it will be displayed in the main viewing pane. Another click on the image will render it in its full size
 The user can input keywords for a search in the search pane on the top right hand corner of the page. The user can specify time ranges in the dropdown menu that pops up when date-range is clicked
 The user can logout at anytime by clicking the "Dropdown" button in the navigation bar and clicking "logout".  
 The user can return to the home page at anytime by clicking on the title in the nav bar.  
