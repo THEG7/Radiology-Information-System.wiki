@@ -87,16 +87,13 @@ cd into to the main directory
 Sync the server  
     ```$ python manage.py syncdb```    
 
-When prompted as to whether you want to define superusers type yes. Name 'admin' password 'admin'.  
-
 *** Note that if you are prompted for a password navigate to the settings.py file and enter your password
 in the "DATABASES" object. ***
 
-Once the sync has been performed successfully all the tables for the database have been created. You now need to run our setup script on the database. Navigate to the directory with the "db_setup_script.sql"(located at 391_project/db_setup_script.sql) and open psql again. Once at the psql prompt type:
-    ```\connect ris_db```  
+Once the sync has been performed successfully all the tables for the database have been updated.
 
 
-Exit Postgres and start the server from the system command line. The manage.py file is located in "/391_project/project_391/manage.py" so navigate to this directory before running the command.
+Start the server from the system command line. The manage.py file is located in "/Radiology-Information-System/RIS/manage.py" so navigate to this directory before running the command.
     ```$ python manage.py runserver```  
 
 Point your web browser to the following link, and register yourself as user and follow the prompts.
