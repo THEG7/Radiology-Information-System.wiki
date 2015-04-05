@@ -37,8 +37,6 @@ Create the database for the app, to do so ensure you are logged back into psql a
 
 
 
-
-
 #### Install Virtualenv (Ensure you are back at the system command prompt and not in psql)
 
 [Virtual Env Installation Instructions](https://virtualenv.pypa.io/en/latest/installation.html)
@@ -57,9 +55,20 @@ make sure you're in the virtualenv.
 
     $ deactivate                    # to leave virtualenv
 
+Outside of your virtualenv,cd the setup script, (located at Radiology-Information-System/tables.sql) 
+
+Login to postgres database as created user 
+    ```$ psql -d ris_db -U myuser```
+
+psql -d mydb -U myuser
+run the setup script, (located at Radiology-Information-System/tables.sql) 
+    ```\i tables.sql```
+
+Logout
 
 Next:
 
+Reactivate your virtual environment and install django
     $ pip install django
 
 git clone repository into your workspace  
@@ -68,8 +77,7 @@ git clone repository into your workspace
 cd into to the project  
     ```$ cd Radiology-Information-System```
 
-Finally install the project depe
-ndencies:  
+Finally install the project dependencies:  
     ```$ pip install -r requirements.txt```  
 
 ## To Run 
@@ -85,13 +93,11 @@ When prompted as to whether you want to define superusers type yes. Name 'admin'
 in the "DATABASES" object. ***
 
 Once the sync has been performed successfully all the tables for the database have been created. You now need to run our setup script on the database. Navigate to the directory with the "db_setup_script.sql"(located at 391_project/db_setup_script.sql) and open psql again. Once at the psql prompt type:
-    ```\connect web_prj_db```  
- 
-Run the setup script, (located at 391_project/db_setup_script.sql) the path is relative to the directory you ran the psql command in to start Postgres.    
-    ```\i db_setup_script.sql```
+    ```\connect ris_db```  
+
 
 Exit Postgres and start the server from the system command line. The manage.py file is located in "/391_project/project_391/manage.py" so navigate to this directory before running the command.
-    ```$ python3 manage.py runserver```  
+    ```$ python manage.py runserver```  
 
 Point your web browser to the following link, and register yourself as user and follow the prompts.
-    http://127.0.0.1:8000/main/register/
+    http://127.0.0.1:8000/ris/register
